@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Movie Recommendation Engine</h1>
+        
+        <div class="options">
+            <select id="industry-select">
+                <option value="hollywood">Hollywood</option>
+                <option value="bollywood">Bollywood</option>
+            </select>
+            
+            <select id="genre-select">
+                <option value="action">Action</option>
+                <option value="comedy">Comedy</option>
+                <option value="romance">Romance</option>
+                <option value="sci-fi">Sci-Fi</option>
+                <option value="horror">Horror</option>
+            </select>
+        </div>
+        
+        <button id="get-movies-btn">Get Recommendations</button>
+        
+        <h2>Your Recommendations:</h2>
+        <div id="movie-list">
+            <p>Select your choices and click the button!</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
